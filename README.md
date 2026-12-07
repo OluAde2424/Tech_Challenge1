@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Overview
 This repository contains a React frontend, and an Express backend that the frontend connects to.
 
@@ -57,3 +58,7 @@ A few examples of extras for this coding challenge:
 4. Running the application in a serverless environment
 
 This is not an exhaustive list of extra features that could be added to this code challenge. At the end of the day, this section is for you to demonstrate any skills you want to show that’s not captured in the core requirement.
+=======
+# Tech_Challenge1
+Tech_Challenge1
+>>>>>>> ba095e52ba2f2eeb4ad12775c48e1d7dc07c0fba
