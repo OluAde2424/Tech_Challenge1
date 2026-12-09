@@ -9,6 +9,6 @@ backend/1PU
 *.tfstate
 *.tfstate.backup
 .terraform.lock.hcl
-
+1PU.pub
 # Nested git repos
 backend/devops-code-challenge1/
