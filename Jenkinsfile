@@ -6,8 +6,8 @@ pipeline {
         AWS_REGION = 'us-east-1'
 
         // ====> Replace with your own ECR repository URIs
-        FRONTEND_REPO = 'devops-challenge-frontend'
-        BACKEND_REPO  = 'devops-challenge-backend'
+        FRONTEND_REPO = '070965069278.dkr.ecr.us-east-1.amazonaws.com/devops-challenge-frontend'
+        BACKEND_REPO  = '070965069278.dkr.ecr.us-east-1.amazonaws.com/devops-challenge-backend'
     }
 
     stages {
