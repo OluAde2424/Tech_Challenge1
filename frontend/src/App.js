@@ -9,7 +9,7 @@ function App() {
   useEffect(() => {
     const getId = async () => {
       try {
-        const resp = await fetch(config)
+        const resp = await fetch(config.backendUrl)
         setSuccessMessage((await resp.json()).id)
       }
       catch(e) {
