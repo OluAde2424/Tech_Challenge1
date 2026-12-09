@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import './App.css';
-import config from './config';
+import API_URL from './config'
 
 function App() {
   const [successMessage, setSuccessMessage] = useState() 
@@ -9,15 +9,15 @@ function App() {
   useEffect(() => {
     const getId = async () => {
       try {
-        const resp = await fetch(config.backendUrl);
-        setSuccessMessage((await resp.json()).message)
+        const resp = await fetch(API_URL)
+        setSuccessMessage((await resp.json()).id)
       }
       catch(e) {
         setFailureMessage(e.message)
       }
     }
     getId()
-  }), [])
+  })
 
   return (
     <div className="App">
