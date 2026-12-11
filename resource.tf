@@ -111,7 +111,3 @@ resource "aws_route_table_association" "private" {
   route_table_id = aws_route_table.private.id
 } 
 
-resource "aws_key_pair" "jenkins_key" {
-  key_name   = "jenkins-new-key"
-  public_key = file("C:/Users/Oluwa/.ssh/github_key.pub") 
-}
