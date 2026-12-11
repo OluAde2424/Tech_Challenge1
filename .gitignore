@@ -9,3 +9,7 @@ node_modules/
 *.tfstate
 *.tfstate.backup
 *.tfplan
+*.pem
+11PU
+11PU.pub
+.terraform/

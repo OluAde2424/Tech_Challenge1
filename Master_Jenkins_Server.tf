@@ -46,3 +46,9 @@ resource "aws_eip" "jenkins_master" {
     Environment = var.environment
   }
 } 
+
+# Create a new AWS Key Pair using the local public key
+resource "aws_key_pair" "jenkins_key" {
+  key_name   = "jenkins-new-key" # You can name this whatever you want
+  public_key = file("~/.ssh/github_key.pub") 
+}
