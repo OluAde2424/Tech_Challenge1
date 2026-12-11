@@ -11,16 +11,20 @@ const app = express()
 app.use(express.json())
 
 app.use((req, res, next) => {
-    res.setHeader('Access-Control-Allow-Origin', CORS_ORIGIN)
-    res.setHeader('Access-Control-Allow-Methods', 'GET')
-    res.setHeader('Access-Control-Allow-Headers', '*')
+    res.setHeader('Access-Control-Allow-Origin', CORS_ORIGIN,'http://localhost:3000')
+    res.setHeader('Access-Control-Allow-Methods', 'GET,POST, PUT, DELETE, OPTIONS')
+    res.setHeader('Access-Control-Allow-Headers', 'content-type, Authorization')
     next();
 })
 app.get(/.*/, (req, res) => {
     console.log(`${new Date().toISOString()} GET`)
     res.json({ message: `SUCCESS ${ID}` });
+<<<<<<< HEAD
 })
 
+=======
+});
+>>>>>>> 4c6571048849f516918026321ca84d565343f51b
 app.listen(PORT, () => {
     console.log(`Backend started on ${PORT}. ctrl+c to exit`)
 })
