@@ -19,12 +19,7 @@ app.use((req, res, next) => {
 app.get(/.*/, (req, res) => {
     console.log(`${new Date().toISOString()} GET`)
     res.json({ message: `SUCCESS ${ID}` });
-<<<<<<< HEAD
-})
-
-=======
 });
->>>>>>> 4c6571048849f516918026321ca84d565343f51b
 app.listen(PORT, () => {
     console.log(`Backend started on ${PORT}. ctrl+c to exit`)
 })
