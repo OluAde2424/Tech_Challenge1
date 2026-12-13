@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         // ====> Replace with your AWS region, e.g., 'us-east-1'
-        AWS_REGION = 'us-east-1'
+        AWS_REGION = 'us-east-1'    
 
         // ====> Replace with your own ECR repository URIs
         FRONTEND_REPO = '070965069278.dkr.ecr.us-east-1.amazonaws.com/devops-challenge-frontend'
@@ -28,7 +28,7 @@ pipeline {
 
         stage('Authenticate to ECR') {
             steps {
-                withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: 'King_Solomon']]) {
+                withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: 'AWSCreds']]) {
                     script {
                         sh '''
                             aws --version
@@ -56,11 +56,11 @@ pipeline {
 
         stage('Update ECS services') {
             steps {
-                withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: 'King_Solomon']]) {
+                withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: 'your-aws-credentials-id']]) {
                     script {
                         sh '''
-                            aws ecs update-service --cluster devops-challenge-cluster --service devops-challenge-frontend-service --force-new-deployment --region $AWS_REGION
-                            aws ecs update-service --cluster devops-challenge-cluster --service devops-challenge-backend-service --force-new-deployment --region $AWS_REGION
+                            aws ecs update-service --cluster your-ecs-cluster-name --service your-frontend-service-name --force-new-deployment --region $AWS_REGION
+                            aws ecs update-service --cluster your-ecs-cluster-name --service your-backend-service-name --force-new-deployment --region $AWS_REGION
                         '''
                     }
                 }
