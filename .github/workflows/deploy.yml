@@ -9,9 +9,9 @@ env:
   AWS_REGION: us-east-1
   ECR_FRONTEND: 070965069278.dkr.ecr.us-east-1.amazonaws.com/devops-challenge-frontend
   ECR_BACKEND: 070965069278.dkr.ecr.us-east-1.amazonaws.com/devops-challenge-backend
-  CLUSTER_NAME: devops-challenge-cluster 
-  FRONTEND_SVC: devops-challenge-frontend-service 
-  BACKEND_SVC:  devops-challenge-backend-service 
+  CLUSTER_NAME: devops-challenge-cluster
+  FRONTEND_SVC: devops-challenge-frontend-service
+  BACKEND_SVC:  devops-challenge-backend-service
 
 jobs:
   build-and-deploy:
